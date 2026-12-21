@@ -80,4 +80,12 @@
     @keyframes drawcrown { 0% { stroke-dashoffset: 120; opacity: 0; } 18% { opacity: 1; } 46% { stroke-dashoffset: 0; } 82% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
   </style></defs>
   <path class="drawcrown" d="M586 62 V34 L614 62 V34" stroke="#B45309" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,86)"/>
+  <!-- v9fx -->
+  <defs>
+    <path id="circText" d="M600 6 a42 42 0 1 1 -0.1 0" fill="none"/>
+    <style>.circspin { transform-box: fill-box; transform-origin: center; animation: circspin 22s linear infinite; }
+    @keyframes circspin { to { transform: rotate(360deg); } }</style>
+  </defs>
+  <g class="circspin"><text fill="#6D5C96" font-family="'Courier New', monospace" font-size="10.5" letter-spacing="3.4">
+    <textPath href="#circText">INTELLIGENCE · PRECISION · CONTROL · </textPath></text></g>
 </svg>

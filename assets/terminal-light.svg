@@ -121,4 +121,18 @@
     <rect class="crt" x="30" y="0" width="1140" height="54" fill="#0891B2" opacity="0"/>
     <rect class="flicker" width="1200" height="452" fill="#1E1033" opacity="0"/>
   </g>
+  <!-- v9fx -->
+  <defs><style>
+    .scr1 { animation: scr 6s steps(1) infinite; } .scr2 { animation: scr 6s steps(1) infinite; animation-delay: .5s; }
+    .scr3 { animation: scr 6s steps(1) infinite; animation-delay: 1s; } .scr4 { animation: scr 6s steps(1) infinite; animation-delay: 1.5s; }
+    @keyframes scr { 0% { opacity: 1; } 34%,100% { opacity: 0; } }
+    .final { animation: final 6s steps(1) infinite; }
+    @keyframes final { 0%,36% { opacity: 0; } 40%,92% { opacity: 1; } 100% { opacity: 0; } }
+  </style></defs>
+  <text x="84" y="416" fill="#0891B2" font-family="'Courier New', monospace" font-size="19">$ status:</text>
+  <text class="scr1" x="196" y="416" fill="#4C3A75" font-family="'Courier New', monospace" font-size="19">X#9!QZ@4&amp;*</text>
+  <text class="scr2" x="196" y="416" fill="#4C3A75" font-family="'Courier New', monospace" font-size="19">L3G3ND4RY!!</text>
+  <text class="scr3" x="196" y="416" fill="#7C3AED" font-family="'Courier New', monospace" font-size="19">LEGEND4RY..</text>
+  <text class="scr4" x="196" y="416" fill="#B45309" font-family="'Courier New', monospace" font-size="19">LEGENDARY!!</text>
+  <text class="final" x="196" y="416" fill="#B45309" font-family="'Courier New', monospace" font-size="19" font-weight="bold">LEGENDARY</text>
 </svg>

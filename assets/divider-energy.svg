@@ -21,4 +21,12 @@
   <!-- v8fx -->
   <g class="travel" style="animation-delay:.28s"><circle cx="60" cy="18" r="9" fill="url(#orb)" opacity=".55"/></g>
   <g class="travel" style="animation-delay:.56s"><circle cx="60" cy="18" r="5.5" fill="url(#orb)" opacity=".32"/></g>
+  <!-- v9fx -->
+  <path d="M0 18 Q 75 2, 150 18 T 300 18 T 450 18 T 600 18 T 750 18 T 900 18 T 1050 18 T 1200 18"
+        stroke="#22D3EE" stroke-opacity=".5" stroke-width="1.6" fill="none">
+    <animate attributeName="d" dur="3.2s" repeatCount="indefinite"
+      values="M0 18 Q 75 2, 150 18 T 300 18 T 450 18 T 600 18 T 750 18 T 900 18 T 1050 18 T 1200 18;
+              M0 18 Q 75 34, 150 18 T 300 18 T 450 18 T 600 18 T 750 18 T 900 18 T 1050 18 T 1200 18;
+              M0 18 Q 75 2, 150 18 T 300 18 T 450 18 T 600 18 T 750 18 T 900 18 T 1050 18 T 1200 18"/>
+  </path>
 </svg>
