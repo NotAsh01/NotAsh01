@@ -1,0 +1,68 @@
+<svg width="560" height="128" viewBox="0 0 560 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Spigot — Arsenal Lite · 32 Items · Live Now">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#150A2E"><animate attributeName="stop-color" values="#150A2E;#A855F7;#150A2E" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset=".55" stop-color="#0B0618"/>
+      <stop offset="1" stop-color="#120A2A"><animate attributeName="stop-color" values="#120A2A;#F5C542;#120A2A" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="ktitle" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#F3EFFF"/><stop offset=".45" stop-color="#F5C542"/><stop offset=".7" stop-color="#A855F7"/><stop offset="1" stop-color="#F3EFFF">
+        <animate attributeName="offset" values="1;.6;1" dur="3.4s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="kglow"><stop stop-color="#F5C542" stop-opacity=".45"/><stop offset="1" stop-color="#F5C542" stop-opacity="0"/></radialGradient>
+    <linearGradient id="kshine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".22"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="kclip"><rect x="2" y="2" width="556" height="124" rx="27"/></clipPath>
+    <style>
+      .kspin { transform-box: fill-box; transform-origin: center; animation: kspin 9s linear infinite; }
+      @keyframes kspin { to { transform: rotate(360deg); } }
+      .kflip { transform-box: fill-box; transform-origin: center; animation: kflip 3.6s ease-in-out infinite; }
+      @keyframes kflip { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(-1); } }
+      .kfloat { animation: kfloat 3s ease-in-out infinite; }
+      @keyframes kfloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      .kring { transform-box: fill-box; transform-origin: center; animation: kring 2.6s ease-out infinite; }
+      @keyframes kring { 0% { transform: scale(.8); opacity: .9; } 100% { transform: scale(1.34); opacity: 0; } }
+      .kshine { animation: kshine 3.2s ease-in-out infinite; }
+      @keyframes kshine { 0%,38% { transform: translateX(-560px) skewX(-16deg); } 76%,100% { transform: translateX(690px) skewX(-16deg); } }
+      .klaser { animation: klaser 2.2s linear infinite; }
+      @keyframes klaser { to { stroke-dashoffset: -1376; } }
+      .karrow { animation: karrow 1.6s ease-in-out infinite; }
+      @keyframes karrow { 0%,100% { transform: translate(0,0); } 50% { transform: translate(6px,-6px); } }
+      .kspark2 { animation: kspark2 3.4s ease-out infinite; opacity: 0; }
+      @keyframes kspark2 { 0% { transform: translateY(0); opacity: 0; } 22% { opacity: .95; } 100% { transform: translateY(-86px); opacity: 0; } }
+      .keq { transform-box: fill-box; transform-origin: bottom center; animation: keq .65s ease-in-out infinite alternate; }
+      @keyframes keq { from { transform: scaleY(.22); } to { transform: scaleY(1); } }
+      .ktick { animation: ktick 11s linear infinite; }
+      @keyframes ktick { from { transform: translateX(0); } to { transform: translateX(-560px); } }
+      .kpulse { animation: kpulse 1.8s ease-in-out infinite; }
+      @keyframes kpulse { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+      .kbreathe { animation: kbreathe 4.6s ease-in-out infinite; }
+      @keyframes kbreathe { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="556" height="124" rx="27" fill="url(#kbg)"/>
+  <g clip-path="url(#kclip)">
+    <ellipse class="kbreathe" cx="90" cy="20" rx="220" ry="110" fill="url(#kglow)"/>
+    <ellipse class="kbreathe" cx="520" cy="122" rx="220" ry="110" fill="url(#kglow)" opacity=".7"/>
+    <circle class="kspark2" style="animation-delay:0.00s" cx="70" cy="118" r="2" fill="#F5C542"/><circle class="kspark2" style="animation-delay:0.55s" cx="128" cy="118" r="3" fill="#F5C542"/><circle class="kspark2" style="animation-delay:1.10s" cx="186" cy="118" r="4" fill="#F5C542"/><circle class="kspark2" style="animation-delay:1.65s" cx="244" cy="118" r="2" fill="#F5C542"/><circle class="kspark2" style="animation-delay:2.20s" cx="302" cy="118" r="3" fill="#F5C542"/><circle class="kspark2" style="animation-delay:2.75s" cx="360" cy="118" r="4" fill="#F5C542"/><circle class="kspark2" style="animation-delay:3.30s" cx="418" cy="118" r="2" fill="#F5C542"/><circle class="kspark2" style="animation-delay:3.85s" cx="476" cy="118" r="3" fill="#F5C542"/>
+    <rect class="kshine" x="0" y="0" width="110" height="128" fill="url(#kshine)"/>
+  </g>
+  <rect x="2" y="2" width="556" height="124" rx="27" fill="none" stroke="#F5C542" stroke-opacity=".45" stroke-width="2"/>
+  <rect class="klaser" x="2" y="2" width="556" height="124" rx="27" fill="none" stroke="#F5C542" stroke-width="3" stroke-dasharray="150 1226" stroke-linecap="round"/>
+  <circle class="kring" cx="68" cy="56" r="38" stroke="#F5C542" stroke-width="2.4" fill="none"/>
+  <g class="kspin"><circle cx="68" cy="56" r="42" stroke="#F5C542" stroke-opacity=".65" stroke-dasharray="4 11" fill="none"/><circle cx="68" cy="14" r="4.4" fill="#F5C542"/></g>
+  <circle cx="68" cy="56" r="34" fill="#F5C542" fill-opacity=".13" stroke="#F5C542" stroke-width="2"/>
+  <g class="kfloat"><g class="kflip" transform="translate(68 56)"><path d="M0 -21 L19 -10 V11 L0 22 L-19 11 V-10 Z M-19 -10 L0 1 L19 -10 M0 1 V22" stroke="#F5C542" stroke-width="3" fill="none" stroke-linejoin="round"/></g></g>
+  <text x="128" y="58" fill="url(#ktitle)" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" letter-spacing="4">SPIGOT</text>
+  <circle class="kpulse" cx="133" cy="82" r="4.4" fill="#34D399"/>
+  <text x="146" y="87" fill="#B7A8E0" font-family="'Courier New', monospace" font-size="13.5" letter-spacing="2">ARSENAL LITE · 32 ITEMS · LIVE NOW</text>
+  <rect class="keq" style="animation-delay:0.00s" x="452" y="86" width="6" height="22" rx="2" fill="#F5C542"/><rect class="keq" style="animation-delay:0.14s" x="463" y="86" width="6" height="22" rx="2" fill="#F5C542"/><rect class="keq" style="animation-delay:0.28s" x="474" y="86" width="6" height="22" rx="2" fill="#F5C542"/><rect class="keq" style="animation-delay:0.42s" x="485" y="86" width="6" height="22" rx="2" fill="#F5C542"/>
+  <circle cx="508" cy="52" r="25" fill="#F5C542" fill-opacity=".16" stroke="#F5C542" stroke-width="2"/>
+  <g class="karrow"><path d="M497 63 L519 41 M506 41 H519 V54" stroke="#F5C542" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <g clip-path="url(#kclip)">
+    <g class="ktick" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" fill="#8B7BB8">
+      <text x="18" y="117">SPIGOT /// ARSENAL LITE /// 32 ITEMS /// WORKING ABILITIES /// LIVE NOW /// </text><text x="578" y="117">SPIGOT /// ARSENAL LITE /// 32 ITEMS /// WORKING ABILITIES /// LIVE NOW /// </text>
+    </g>
+  </g>
+</svg>
