@@ -21,6 +21,11 @@
 | **SIDE — NOIR // VOID** | Dark, minimal editorial web experience | 🟢 [Public](https://github.com/NotAsh01/noir-void-site) |
 | **DAILY — AI TOOLING** | Agents, automation and dashboards that make shipping faster | 🔵 Recurring |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boss-dark.svg" />
+  <img src="assets/boss-light.svg" width="100%" alt="Next boss: first paying customer. HP unknown. Weakness: a plugin worth paying for." />
+</picture>
+
 ## 🏆 Achievements
 
 - [x] Shipped a plugin to Spigot — 32-item Arsenal Lite, live now
@@ -41,12 +46,14 @@
   <img src="assets/skilltree-light.svg" width="100%" alt="Skill tree — Java 21 root unlocking Paper API and Python, then custom GUIs, economies, anti-cheat and AI agents, converging on Noctryx (main quest) and Arsenal (shipping)." />
 </picture>
 
-```console
-$ whoami
-notash01 — skyblock systems engineer, guild noctryx
-$ ./build --world noctryx --economy trustworthy --dupes none
-[ok] intelligence. precision. control.
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg" />
+  <img src="assets/orbit-light.svg" width="100%" alt="The Noctryx system — Noctryx at the centre, Arsenal, Noir Void, AI Lab and Spigot Lite orbiting it." />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
+  <img src="assets/terminal-light.svg" width="100%" alt="Terminal — whoami: notash01, skyblock systems engineer, guild noctryx. Build world noctryx: economy trustworthy, dupes none, anti-cheat ABADDON armed. Deploy rank founder. Live: intelligence, precision, control." />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />

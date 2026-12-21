@@ -67,7 +67,7 @@
   <rect x="14" y="14" width="1172" height="532" rx="14" stroke="#7C3AED" stroke-opacity=".45"/>
   <rect x="14" y="14" width="1172" height="2" fill="url(#edge)" opacity=".85"/>
   <g clip-path="url(#panelClip)"><ellipse class="breathe" cx="600" cy="270" rx="560" ry="240" fill="url(#nebula)"/><ellipse class="breathe" cx="1050" cy="90" rx="300" ry="150" fill="url(#nebulaCyan)"/><rect class="sweep" x="0" y="-30" width="260" height="600" fill="url(#sweepGrad)"/></g>
-  <text x="64" y="66" fill="#22D3EE" font-family="'Courier New', monospace" font-size="15" letter-spacing="4">✦</text>
+  <text x="64" y="66" fill="#22D3EE" font-family="'Courier New', monospace" font-size="15" letter-spacing="4">05</text>
   <text x="140" y="68" fill="#F3EFFF" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="5">SKILL TREE</text>
   <rect x="64" y="86" width="72" height="3.5" rx="1.75" fill="#F5C542"/>
   <rect x="144" y="86" width="22" height="3.5" rx="1.75" fill="#A855F7"/>
