@@ -8,7 +8,6 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.instagram.com/afaaq.khan6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-instagram-dark.svg" /><img src="assets/key-instagram-light.svg" alt="Instagram" /></picture></a>&nbsp;
   <a href="https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-spigot-dark.svg" /><img src="assets/key-spigot-light.svg" alt="Spigot — Noctryx Arsenal Lite" /></picture></a>&nbsp;
   <a href="https://github.com/NotAsh01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-repos-dark.svg" /><img src="assets/key-repos-light.svg" alt="Repositories" /></picture></a>
 </p>
