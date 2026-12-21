@@ -79,7 +79,6 @@
     .drawcrown { stroke-dasharray: 120; animation: drawcrown 5s ease-in-out infinite; }
     @keyframes drawcrown { 0% { stroke-dashoffset: 120; opacity: 0; } 18% { opacity: 1; } 46% { stroke-dashoffset: 0; } 82% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
   </style></defs>
-  <path class="drawcrown" d="M586 62 V34 L614 62 V34" stroke="#F5C542" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,86)"/>
   <!-- v9fx -->
   <defs>
     <path id="circText" d="M600 6 a42 42 0 1 1 -0.1 0" fill="none"/>
