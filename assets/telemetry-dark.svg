@@ -1,0 +1,69 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live telemetry: 1 followers, 2 public repositories, 0 stars, building since 2023, status online. Synced 21 DEC 2026.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#170B33"/><stop offset="1" stop-color="#0B0618"/></linearGradient>
+    <radialGradient id="nebula"><stop stop-color="#8B5CF6" stop-opacity=".38"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#8B5CF6" stroke-opacity=".10"/></pattern>
+    <clipPath id="panelClip"><rect width="1200" height="420" rx="26"/></clipPath>
+    <style>
+      .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+      @keyframes rise { from { transform: translateY(26px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+      .pulse { animation: pulse 1.9s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+      .ecg { stroke-dasharray: 1400; animation: ecg 4.4s linear infinite; }
+      @keyframes ecg { from { stroke-dashoffset: 1400; } to { stroke-dashoffset: -1400; } }
+      .radar { transform-box: fill-box; transform-origin: center; animation: radar 5s linear infinite; }
+      @keyframes radar { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+  <g clip-path="url(#panelClip)">
+    <rect width="1200" height="420" fill="url(#bg)"/><rect width="1200" height="420" fill="url(#grid)"/>
+    <ellipse cx="1060" cy="40" rx="380" ry="180" fill="url(#nebula)"/>
+    <polyline class="ecg" points="0,392 180,392 220,392 245,362 275,414 300,392 520,392 560,392 585,362 615,414 640,392 860,392 900,392 925,362 955,414 980,392 1200,392" stroke="#22D3EE" stroke-opacity=".55" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="26" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="2"/>
+  <text x="64" y="72" fill="#22D3EE" font-family="'Courier New', monospace" font-size="17" letter-spacing="3">04</text>
+  <text x="118" y="72" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="7">LIVE TELEMETRY</text>
+  <rect x="64" y="88" width="72" height="4" rx="2" fill="#F5C451"/>
+  <g class="radar"><path d="M1084 66 L1116 44 A40 40 0 0 1 1124 66 Z" fill="#22D3EE" fill-opacity=".35"/></g>
+  <circle cx="1084" cy="66" r="40" stroke="#22D3EE" stroke-opacity=".5" fill="none"/>
+  <circle cx="1084" cy="66" r="24" stroke="#22D3EE" stroke-opacity=".35" fill="none"/>
+  <circle cx="1084" cy="66" r="4" fill="#22D3EE"/>
+  <text x="1136" y="112" fill="#7E72B8" font-family="'Courier New', monospace" font-size="12.5" letter-spacing="2" text-anchor="end">SYNCED 21 DEC 2026</text>
+
+  <g class="rise" style="animation-delay:0ms">
+    <rect x="64" y="128" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#8B5CF6" stroke-opacity=".5"/>
+    <rect x="64" y="128" width="336" height="4" rx="2" fill="#8B5CF6"/>
+    <text x="92" y="166" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">REPOSITORIES</text>
+    <text x="92" y="208" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">11</text>
+  </g>
+  <g class="rise" style="animation-delay:130ms">
+    <rect x="432" y="128" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#22D3EE" stroke-opacity=".5"/>
+    <rect x="432" y="128" width="336" height="4" rx="2" fill="#22D3EE"/>
+    <text x="460" y="166" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">PUBLIC SHOWCASE</text>
+    <text x="460" y="208" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">2</text>
+  </g>
+  <g class="rise" style="animation-delay:260ms">
+    <rect x="800" y="128" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#F5C451" stroke-opacity=".5"/>
+    <rect x="800" y="128" width="336" height="4" rx="2" fill="#F5C451"/>
+    <text x="828" y="166" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">ITEMS SHIPPED</text>
+    <text x="828" y="208" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">250+</text>
+  </g>
+  <g class="rise" style="animation-delay:390ms">
+    <rect x="64" y="246" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#8B5CF6" stroke-opacity=".5"/>
+    <rect x="64" y="246" width="336" height="4" rx="2" fill="#8B5CF6"/>
+    <text x="92" y="284" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">SYSTEMS BUILT</text>
+    <text x="92" y="326" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">20+</text>
+  </g>
+  <g class="rise" style="animation-delay:520ms">
+    <rect x="432" y="246" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#22D3EE" stroke-opacity=".5"/>
+    <rect x="432" y="246" width="336" height="4" rx="2" fill="#22D3EE"/>
+    <text x="460" y="284" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">BUILDING SINCE</text>
+    <text x="460" y="326" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">2023</text>
+  </g>
+  <g class="rise" style="animation-delay:650ms">
+    <rect x="800" y="246" width="336" height="98" rx="16" fill="#1E1040" fill-opacity=".65" stroke="#F5C451" stroke-opacity=".5"/>
+    <rect x="800" y="246" width="336" height="4" rx="2" fill="#F5C451"/>
+    <text x="828" y="284" fill="#7E72B8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">STATUS</text>
+    <text x="828" y="326" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2">ONLINE</text><circle class="pulse" cx="996" cy="298" r="7" fill="#34D399"/>
+  </g>
+</svg>
