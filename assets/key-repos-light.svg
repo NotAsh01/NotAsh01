@@ -1,12 +1,12 @@
-<svg width="252" height="52" viewBox="0 0 252 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Repositories">
+<svg width="260" height="52" viewBox="0 0 260 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Repositories">
   <style>.pulse { animation: pulse 2.6s ease-in-out infinite; } @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }</style>
-  <rect x="1" y="1" width="250" height="50" rx="25" fill="#F5F3FF" stroke="#0891B2" stroke-opacity=".8" stroke-width="1.6"/>
-  <circle class="pulse" cx="28" cy="26" r="5" fill="#0891B2"/>
-  <text x="44" y="32" fill="#1E1033" font-family="'Courier New', monospace" font-size="16" font-weight="bold" letter-spacing="3">REPOSITORIES</text>
-  <path d="M214 33 L228 19 M220 19 H228 V27" stroke="#0891B2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1" y="1" width="258" height="50" rx="25" fill="#F5F3FF" stroke="#0891B2" stroke-opacity=".8" stroke-width="1.6"/>
+  <path d="M28 14 L43 21 L28 28 L13 21 Z M13 28 L28 35 L43 28 M13 35 L28 42 L43 35" stroke="#0891B2" stroke-width="2.2" fill="none" stroke-linejoin="round" transform="translate(0,-3)"/>
+  <text x="52" y="32" fill="#1E1033" font-family="'Courier New', monospace" font-size="16" font-weight="bold" letter-spacing="3">REPOSITORIES</text>
+  <path d="M222 33 L236 19 M228 19 H236 V27" stroke="#0891B2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- v3fx -->
-  <defs><clipPath id="pill"><rect x="1" y="1" width="250" height="50" rx="25"/></clipPath>
+  <defs><clipPath id="pill"><rect x="1" y="1" width="258" height="50" rx="25"/></clipPath>
   <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".22"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
-  <style>.kshine { animation: kshine 3.8s ease-in-out infinite; } @keyframes kshine { 0%,45% { transform: translateX(-252px) skewX(-16deg); } 80%,100% { transform: translateX(342px) skewX(-16deg); } }</style></defs>
+  <style>.kshine { animation: kshine 3.8s ease-in-out infinite; } @keyframes kshine { 0%,45% { transform: translateX(-260px) skewX(-16deg); } 80%,100% { transform: translateX(350px) skewX(-16deg); } }</style></defs>
   <g clip-path="url(#pill)"><rect class="kshine" x="0" y="0" width="70" height="52" fill="url(#shine)"/></g>
 </svg>

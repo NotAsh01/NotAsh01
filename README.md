@@ -6,8 +6,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-spigot-dark.svg" /><img src="assets/key-spigot-light.svg" width="174" height="52" alt="Spigot — Noctryx Arsenal Lite" /></picture></a>&nbsp;
-  <a href="https://github.com/NotAsh01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-repos-dark.svg" /><img src="assets/key-repos-light.svg" width="252" height="52" alt="Repositories" /></picture></a>
+  <a href="https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-spigot-dark.svg" /><img src="assets/key-spigot-light.svg" width="182" height="52" alt="Spigot — Noctryx Arsenal Lite" /></picture></a>&nbsp;
+  <a href="https://github.com/NotAsh01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-repos-dark.svg" /><img src="assets/key-repos-light.svg" width="260" height="52" alt="Repositories" /></picture></a>
 </p>
 
 <img src="assets/divider-energy.svg" width="100%" alt="" />
@@ -16,11 +16,11 @@
 
 | Quest | Objective | Status |
 |:--|:--|:--|
-| **MAIN — NOCTRYX** | A full SkyBlock world: islands, skills, minions, bazaar, dungeons, slayers, pets, ABADDON anti-cheat | 🟣 In progress |
-| **SIDE — NOCTRYX ARSENAL** | Hundreds of SkyBlock-style items with working abilities, ranks, tab & scoreboard in one plugin | 🟡 Shipping — [Lite live on Spigot](https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/) |
-| **SIDE — NOIR // VOID** | Dark, minimal editorial web experience | 🟢 [Public](https://github.com/NotAsh01/noir-void-site) |
-| **DAILY — AI TOOLING** | Agents, automation and dashboards that make shipping faster | 🔵 Recurring |
-| **NEXT BOSS** | First paying customer — weakness: a plugin worth paying for | 👹 HP ??? |
+| **MAIN — NOCTRYX** | A full SkyBlock world: islands, skills, minions, bazaar, dungeons, slayers, pets, ABADDON anti-cheat | 🟣 In progress · ▰▰▰▱▱ |
+| **SIDE — NOCTRYX ARSENAL** | Hundreds of SkyBlock-style items with working abilities, ranks, tab & scoreboard in one plugin | 🟡 Shipping · ▰▰▰▰▱ — [Lite live on Spigot](https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/) |
+| **SIDE — NOIR // VOID** | Dark, minimal editorial web experience | 🟢 Shipped · ▰▰▰▰▰ · [Public](https://github.com/NotAsh01/noir-void-site) |
+| **DAILY — AI TOOLING** | Agents, automation and dashboards that make shipping faster | 🔵 Recurring · ▰▰▱▱▱ |
+| **NEXT BOSS** | First paying customer — weakness: a plugin worth paying for | 👹 HP ??? · ▱▱▱▱▱ |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skilltree-dark.svg" />

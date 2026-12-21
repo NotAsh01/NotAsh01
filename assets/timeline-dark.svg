@@ -155,4 +155,12 @@
   <rect x="1188" y="2" width="10" height="10" fill="#22D3EE"/>
   <rect x="2" y="460" width="10" height="10" fill="#22D3EE"/>
   <rect x="1188" y="460" width="10" height="10" fill="#22D3EE"/>
+  <!-- v7fx -->
+  <path d="M170 168 H746" stroke="url(#barGold)" stroke-width="4.5" stroke-linecap="round" opacity=".9"/>
+  <path d="M160 168 L167 175 L182 158" stroke="#F5C542" stroke-width="3" fill="none" stroke-linecap="round" transform="translate(288,0)"/>
+  <g transform="translate(1034,168)">
+    <rect x="-10" y="-2" width="20" height="16" rx="3.5" fill="none" stroke="#A855F7" stroke-width="2.6"/>
+    <path d="M-6 -2 V-8 a6 6 0 0 1 12 0 V-2" fill="none" stroke="#A855F7" stroke-width="2.6"/>
+    <circle cy="6" r="2.8" fill="#A855F7"/>
+  </g>
 </svg>
