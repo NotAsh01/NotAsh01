@@ -1,10 +1,8 @@
-<!-- Profile README for NotAsh01 — futuristic panel system, dark/light aware -->
-
-<img src="assets/ticker.svg" width="100%" alt="Noctryx Arsenal Lite live on Spigot · Java 21 · Paper · SkyBlock systems · AI + automation · Intelligence. Precision. Control." />
+<!-- NotAsh01 — player profile. Character sheet, quest log, inventory. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="NOTASH01 — Creating what doesn't exist. Software engineering, AI systems and Minecraft worlds. Java 21, Paper, Python, automation. Est. 2023, India." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/character-dark.svg" />
+  <img src="assets/character-light.svg" width="100%" alt="Player profile — NOTASH01, class: SkyBlock engineer, guild: Noctryx, base: India (IST), since 2023. Creating what doesn't exist. Attributes: systems design S, Minecraft/Paper S, AI + automation A, shipping A, visual identity A." />
 </picture>
 
 <p align="center">
@@ -12,25 +10,36 @@
   <a href="https://github.com/NotAsh01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-repos-dark.svg" /><img src="assets/key-repos-light.svg" width="252" height="52" alt="Repositories" /></picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lore-dark.svg" />
-  <img src="assets/lore-light.svg" width="100%" alt="The lore: started with a SkyBlock remake, refused to stop. Now building NOCTRYX — islands, minions, dungeons, slayers and an economy that has to survive real players. AI tooling, automation, and shipping plugins people can actually install." />
-</picture>
+## ⚔️ Quest Log
+
+| Quest | Objective | Status |
+|:--|:--|:--|
+| **MAIN — NOCTRYX** | A full SkyBlock world: islands, skills, minions, bazaar, dungeons, slayers, pets, ABADDON anti-cheat | 🟣 In progress |
+| **SIDE — NOCTRYX ARSENAL** | Hundreds of SkyBlock-style items with working abilities, ranks, tab & scoreboard in one plugin | 🟡 Shipping — [Lite live on Spigot](https://www.spigotmc.org/resources/noctryx-arsenal-lite-skyblock-style-items-abilities-ranks-tab-scoreboard.141778/) |
+| **SIDE — NOIR // VOID** | Dark, minimal editorial web experience | 🟢 [Public](https://github.com/NotAsh01/noir-void-site) |
+| **DAILY — AI TOOLING** | Agents, automation and dashboards that make shipping faster | 🔵 Recurring |
+
+## 🏆 Achievements
+
+- [x] Shipped a plugin to Spigot — 32-item Arsenal Lite, live now
+- [x] Built 250+ custom items, every one with a working ability
+- [x] Economy systems that have to survive real players — bazaar, auctions, bank, trading
+- [x] Anti-cheat with persistent violations, because dupers never sleep
+- [ ] First paying customer
+- [ ] 100-player load test on a dedicated host
+- [ ] NOCTRYX v1.0 launch
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" />
-  <img src="assets/numbers-light.svg" width="100%" alt="The numbers: 250+ custom items built, 32 items live on Spigot, 11 repositories, building since 2023." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/inventory-dark.svg" />
+  <img src="assets/inventory-light.svg" width="100%" alt="Inventory — Java 21, Paper API, Python, Maven, SQLite, FastAPI, Git, GitHub, Discord, JavaScript, HTML/CSS, Linux, CI/CD, AI agents, custom GUIs, economies, anti-cheat, VS Code." />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg" />
-  <img src="assets/projects-light.svg" width="100%" alt="Featured systems: NOCTRYX flagship SkyBlock world (private), NOCTRYX ARSENAL item plugin with Spigot Lite live, NOIR // VOID public web experience, and AI workspace tooling (private)." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <img src="assets/stack-light.svg" width="100%" alt="The stack: Java, Python, JavaScript, HTML, CSS, SQL · Paper API, Bukkit/Spigot, Maven, SQLite, custom GUIs · FastAPI, agents, Discord bots, CI/CD, GitHub Actions · Git, GitHub, VS Code, Linux." />
-</picture>
+```console
+$ whoami
+notash01 — skyblock systems engineer, guild noctryx
+$ ./build --world noctryx --economy trustworthy --dupes none
+[ok] intelligence. precision. control.
+```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
