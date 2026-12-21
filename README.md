@@ -1,4 +1,7 @@
-<!-- NotAsh01 — player profile. Character sheet, quest log, inventory. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
+  <img src="assets/intro-light.svg" width="100%" alt="NOTASH01 — Creating what doesn't exist. SkyBlock systems, AI, automation. A Noctryx production, est. 2023, India." />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/character-dark.svg" />
@@ -51,9 +54,30 @@
   <img src="assets/orbit-light.svg" width="100%" alt="The Noctryx system — Noctryx at the centre, Arsenal, Noir Void, AI Lab and Spigot Lite orbiting it." />
 </picture>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/regions-dark.svg" />
+  <img src="assets/regions-light.svg" width="100%" alt="Noctryx world map — the Hub connected to Bazaar, Dungeon, Slayer Den, Night Market and Private Islands." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg" />
+  <img src="assets/timeline-light.svg" width="100%" alt="The journey — Phase I origin remake, Phase II systems, Phase III Arsenal ships on Spigot, Phase IV Noctryx launch. 250+ custom items, 32 live on Spigot, 11 repositories." />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
   <img src="assets/terminal-light.svg" width="100%" alt="Terminal — whoami: notash01, skyblock systems engineer, guild noctryx. Build world noctryx: economy trustworthy, dupes none, anti-cheat ABADDON armed. Deploy rank founder. Live: intelligence, precision, control." />
 </picture>
+
+## 📡 Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/A855F7/NotAsh01" alt="NotAsh01 contribution graph" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NotAsh01&show_icons=true&hide_border=true&bg_color=0B0618&title_color=F5C542&text_color=E9D5FF&icon_color=A855F7" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotAsh01&layout=compact&hide_border=true&bg_color=0B0618&title_color=F5C542&text_color=E9D5FF" alt="Most used languages" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
