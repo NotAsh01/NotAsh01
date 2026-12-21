@@ -9,4 +9,7 @@
   <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".22"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
   <style>.kshine { animation: kshine 3.8s ease-in-out infinite; } @keyframes kshine { 0%,45% { transform: translateX(-182px) skewX(-16deg); } 80%,100% { transform: translateX(272px) skewX(-16deg); } }</style></defs>
   <g clip-path="url(#pill)"><rect class="kshine" x="0" y="0" width="70" height="52" fill="url(#shine)"/></g>
+  <!-- v8fx -->
+  <style>.kborder { animation: kborder 2.6s linear infinite; } @keyframes kborder { to { stroke-dashoffset: -44; } }</style>
+  <rect class="kborder" x="1" y="1" width="180" height="50" rx="25" fill="none" stroke="#F5C542" stroke-opacity=".65" stroke-width="1.6" stroke-dasharray="12 32"/>
 </svg>

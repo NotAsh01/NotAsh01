@@ -75,40 +75,40 @@
   <text x="1136" y="66" fill="#6D5C96" font-family="'Courier New', monospace" font-size="13" letter-spacing="3" text-anchor="end">ALL PATHS UNLOCKED</text>
   <path d="M150 250 C 280 250, 280 140, 410 140" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-java-paper" class="flow" d="M150 250 C 280 250, 280 140, 410 140" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.2s" repeatCount="indefinite"><mpath href="#edge-java-paper"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.4s" repeatCount="indefinite"><mpath href="#edge-java-paper"/></animateMotion></circle>
   <path d="M150 250 C 280 250, 280 360, 410 360" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-java-python" class="flow" d="M150 250 C 280 250, 280 360, 410 360" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.4s" repeatCount="indefinite"><mpath href="#edge-java-python"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.1s" repeatCount="indefinite"><mpath href="#edge-java-python"/></animateMotion></circle>
   <path d="M410 140 C 540 140, 540 80, 670 80" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-paper-gui" class="flow" d="M410 140 C 540 140, 540 80, 670 80" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.1s" repeatCount="indefinite"><mpath href="#edge-paper-gui"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.8s" repeatCount="indefinite"><mpath href="#edge-paper-gui"/></animateMotion></circle>
   <path d="M410 140 C 540 140, 540 205, 670 205" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-paper-eco" class="flow" d="M410 140 C 540 140, 540 205, 670 205" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.8s" repeatCount="indefinite"><mpath href="#edge-paper-eco"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.5s" repeatCount="indefinite"><mpath href="#edge-paper-eco"/></animateMotion></circle>
   <path d="M410 140 C 540 140, 540 320, 670 320" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-paper-ac" class="flow" d="M410 140 C 540 140, 540 320, 670 320" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.6s" repeatCount="indefinite"><mpath href="#edge-paper-ac"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.6s" repeatCount="indefinite"><mpath href="#edge-paper-ac"/></animateMotion></circle>
   <path d="M410 360 C 540 360, 540 448, 670 448" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-python-ai" class="flow" d="M410 360 C 540 360, 540 448, 670 448" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.9s" repeatCount="indefinite"><mpath href="#edge-python-ai"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.6s" repeatCount="indefinite"><mpath href="#edge-python-ai"/></animateMotion></circle>
   <path d="M410 360 C 540 360, 540 320, 670 320" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-python-ac" class="flow" d="M410 360 C 540 360, 540 320, 670 320" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.8s" repeatCount="indefinite"><mpath href="#edge-python-ac"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.6s" repeatCount="indefinite"><mpath href="#edge-python-ac"/></animateMotion></circle>
   <path d="M670 80 C 820 80, 820 390, 970 390" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-gui-arsenal" class="flow" d="M670 80 C 820 80, 820 390, 970 390" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.2s" repeatCount="indefinite"><mpath href="#edge-gui-arsenal"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.6s" repeatCount="indefinite"><mpath href="#edge-gui-arsenal"/></animateMotion></circle>
   <path d="M670 205 C 820 205, 820 190, 970 190" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-eco-noctryx" class="flow" d="M670 205 C 820 205, 820 190, 970 190" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.4s" repeatCount="indefinite"><mpath href="#edge-eco-noctryx"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.2s" repeatCount="indefinite"><mpath href="#edge-eco-noctryx"/></animateMotion></circle>
   <path d="M670 320 C 820 320, 820 190, 970 190" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-ac-noctryx" class="flow" d="M670 320 C 820 320, 820 190, 970 190" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.0s" repeatCount="indefinite"><mpath href="#edge-ac-noctryx"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.7s" repeatCount="indefinite"><mpath href="#edge-ac-noctryx"/></animateMotion></circle>
   <path d="M670 448 C 820 448, 820 190, 970 190" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-ai-noctryx" class="flow" d="M670 448 C 820 448, 820 190, 970 190" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.9s" repeatCount="indefinite"><mpath href="#edge-ai-noctryx"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.4s" repeatCount="indefinite"><mpath href="#edge-ai-noctryx"/></animateMotion></circle>
   <path d="M670 205 C 820 205, 820 390, 970 390" stroke="#7C3AED" stroke-opacity=".28" stroke-width="5" fill="none"/>
   <path id="edge-eco-arsenal" class="flow" d="M670 205 C 820 205, 820 390, 970 390" stroke="#0891B2" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
-  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.7s" repeatCount="indefinite"><mpath href="#edge-eco-arsenal"/></animateMotion></circle>
+  <circle r="4" fill="#B45309" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.3s" repeatCount="indefinite"><mpath href="#edge-eco-arsenal"/></animateMotion></circle>
   <g class="rise" style="animation-delay:0ms">
     <circle cx="150" cy="250" r="59" stroke="#B45309" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
     <circle cx="150" cy="250" r="46" fill="#FFFFFF" fill-opacity=".85" stroke="#B45309" stroke-width="2.6" filter="url(#glow)"/>
@@ -177,4 +177,10 @@
   <rect x="1188" y="2" width="10" height="10" fill="#0891B2"/>
   <rect x="2" y="548" width="10" height="10" fill="#0891B2"/>
   <rect x="1188" y="548" width="10" height="10" fill="#0891B2"/>
+  <!-- v8fx -->
+  <defs><style>
+    .activate { transform-box: fill-box; transform-origin: center; animation: activate 4.4s ease-out infinite; opacity: 0; }
+    @keyframes activate { 0% { transform: scale(.82); opacity: 0; } 14% { opacity: .95; } 42%,100% { transform: scale(1.45); opacity: 0; } }
+  </style></defs>
+  <circle class="activate" style="animation-delay:0s" cx="150" cy="250" r="52" stroke="#B45309" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:0.7s" cx="410" cy="140" r="44" stroke="#7C3AED" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:0.7s" cx="410" cy="360" r="44" stroke="#0891B2" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:1.4s" cx="670" cy="80" r="40" stroke="#7C3AED" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:1.4s" cx="670" cy="205" r="40" stroke="#B45309" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:1.4s" cx="670" cy="320" r="40" stroke="#7C3AED" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:1.4s" cx="670" cy="448" r="40" stroke="#0891B2" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:2.2s" cx="970" cy="190" r="58" stroke="#B45309" stroke-width="2.4" fill="none"/><circle class="activate" style="animation-delay:2.2s" cx="970" cy="390" r="50" stroke="#0891B2" stroke-width="2.4" fill="none"/><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-2.62s" repeatCount="indefinite"><mpath href="#edge-java-paper"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-2.32s" repeatCount="indefinite"><mpath href="#edge-java-python"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-1.02s" repeatCount="indefinite"><mpath href="#edge-paper-gui"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-2.72s" repeatCount="indefinite"><mpath href="#edge-paper-eco"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-0.82s" repeatCount="indefinite"><mpath href="#edge-paper-ac"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-1.82s" repeatCount="indefinite"><mpath href="#edge-python-ai"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-2.82s" repeatCount="indefinite"><mpath href="#edge-python-ac"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-0.82s" repeatCount="indefinite"><mpath href="#edge-gui-arsenal"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-2.42s" repeatCount="indefinite"><mpath href="#edge-eco-noctryx"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-1.92s" repeatCount="indefinite"><mpath href="#edge-ac-noctryx"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-0.62s" repeatCount="indefinite"><mpath href="#edge-ai-noctryx"/></animateMotion></circle><circle r="2.6" fill="#0891B2" opacity=".55"><animateMotion dur="3.2s" begin="-0.52s" repeatCount="indefinite"><mpath href="#edge-eco-arsenal"/></animateMotion></circle>
 </svg>

@@ -110,4 +110,15 @@
   <!-- v7fx -->
   <text x="56" y="118" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">01</text><text x="56" y="160" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">02</text><text x="56" y="202" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">03</text><text x="56" y="244" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">04</text><text x="56" y="286" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">05</text><text x="56" y="328" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">06</text><text x="56" y="370" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" opacity=".75">07</text>
   <path d="M40 86 H1160" stroke="url(#edge)" stroke-width="1.6" opacity=".8"/>
+  <!-- v8fx -->
+  <defs><style>
+    .crt { animation: crt 4.6s linear infinite; }
+    @keyframes crt { 0% { transform: translateY(-70px); opacity: 0; } 12% { opacity: .5; } 88% { opacity: .5; } 100% { transform: translateY(470px); opacity: 0; } }
+    .flicker { animation: flicker 7s steps(1) infinite; }
+    @keyframes flicker { 0%,93%,100% { opacity: 0; } 94% { opacity: .10; } 96% { opacity: .03; } 97% { opacity: .12; } }
+  </style></defs>
+  <g clip-path="url(#panelClip)">
+    <rect class="crt" x="30" y="0" width="1140" height="54" fill="#22D3EE" opacity="0"/>
+    <rect class="flicker" width="1200" height="452" fill="#F3EFFF" opacity="0"/>
+  </g>
 </svg>

@@ -18,4 +18,7 @@
   <g class="travel"><circle cx="60" cy="18" r="15" fill="url(#orb)"/><circle cx="60" cy="18" r="3.6" fill="#FFFFFF"/></g>
   <path d="M600 5 L613 18 L600 31 L587 18 Z" stroke="#F5C542" stroke-width="1.8" fill="#0B0618"/>
   <circle class="pulse" cx="600" cy="18" r="3.4" fill="#F5C542"/>
+  <!-- v8fx -->
+  <g class="travel" style="animation-delay:.28s"><circle cx="60" cy="18" r="9" fill="url(#orb)" opacity=".55"/></g>
+  <g class="travel" style="animation-delay:.56s"><circle cx="60" cy="18" r="5.5" fill="url(#orb)" opacity=".32"/></g>
 </svg>
