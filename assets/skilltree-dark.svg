@@ -1,0 +1,168 @@
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skill tree: Java 21 root unlocking Paper API and Python, then custom GUIs, economies, anti-cheat and AI agents, converging on Noctryx and Arsenal.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0618"/><stop offset="1" stop-color="#150A2E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity="0"/><stop offset=".3" stop-color="#A855F7"/>
+      <stop offset=".55" stop-color="#F5C542"/><stop offset=".8" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F3EFFF"/><stop offset=".35" stop-color="#A855F7"/>
+      <stop offset=".55" stop-color="#F5C542"/><stop offset=".75" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F3EFFF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0; -1 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6D28D9"/><stop offset=".6" stop-color="#A855F7"/><stop offset="1" stop-color="#E9D5FF"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#B8860B"/><stop offset=".6" stop-color="#F5C542"/><stop offset="1" stop-color="#FFE9A8"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0E7490"/><stop offset=".6" stop-color="#22D3EE"/><stop offset="1" stop-color="#CFFAFE"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#A855F7" stop-opacity=".34"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaCyan" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#22D3EE" stop-opacity=".26"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="panelClip"><rect width="1200" height="560" rx="20"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#A855F7" stroke-opacity=".06"/>
+    </pattern>
+    <style>
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+      .dash { animation: dash 3s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -54; } }
+      .twinkle { animation: pulse 3.6s ease-in-out infinite; }
+      .twinkle2 { animation: pulse 4.8s ease-in-out infinite; animation-delay: 1.1s; }
+      .sweep { animation: sweep 6.5s ease-in-out infinite; }
+      @keyframes sweep { 0%,55% { transform: translateX(-520px) skewX(-14deg); } 85%,100% { transform: translateX(1720px) skewX(-14deg); } }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 26s linear infinite; }
+      .spinr { transform-box: fill-box; transform-origin: center; animation: spinr 18s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes spinr { to { transform: rotate(-360deg); } }
+      .breathe { animation: breathe 5s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+          .flow { animation: flow 1.15s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -18; } }
+    </style>
+  </defs>
+  <rect width="1200" height="560" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="20" fill="url(#grid)"/>
+  <rect x="14" y="14" width="1172" height="532" rx="14" stroke="#7C3AED" stroke-opacity=".45"/>
+  <rect x="14" y="14" width="1172" height="2" fill="url(#edge)" opacity=".85"/>
+  <g clip-path="url(#panelClip)"><ellipse class="breathe" cx="600" cy="270" rx="560" ry="240" fill="url(#nebula)"/><ellipse class="breathe" cx="1050" cy="90" rx="300" ry="150" fill="url(#nebulaCyan)"/><rect class="sweep" x="0" y="-30" width="260" height="600" fill="url(#sweepGrad)"/></g>
+  <text x="64" y="66" fill="#22D3EE" font-family="'Courier New', monospace" font-size="15" letter-spacing="4">✦</text>
+  <text x="140" y="68" fill="#F3EFFF" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="5">SKILL TREE</text>
+  <rect x="64" y="86" width="72" height="3.5" rx="1.75" fill="#F5C542"/>
+  <rect x="144" y="86" width="22" height="3.5" rx="1.75" fill="#A855F7"/>
+  <rect x="172" y="86" width="10" height="3.5" rx="1.75" fill="#22D3EE"/>
+  <text x="1136" y="66" fill="#8B7BB8" font-family="'Courier New', monospace" font-size="13" letter-spacing="3" text-anchor="end">ALL PATHS UNLOCKED</text>
+  <path d="M150 250 C 280 250, 280 140, 410 140" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M150 250 C 280 250, 280 140, 410 140" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M150 250 C 280 250, 280 360, 410 360" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M150 250 C 280 250, 280 360, 410 360" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M410 140 C 540 140, 540 80, 670 80" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M410 140 C 540 140, 540 80, 670 80" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M410 140 C 540 140, 540 205, 670 205" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M410 140 C 540 140, 540 205, 670 205" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M410 140 C 540 140, 540 320, 670 320" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M410 140 C 540 140, 540 320, 670 320" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M410 360 C 540 360, 540 448, 670 448" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M410 360 C 540 360, 540 448, 670 448" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M410 360 C 540 360, 540 320, 670 320" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M410 360 C 540 360, 540 320, 670 320" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M670 80 C 820 80, 820 390, 970 390" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M670 80 C 820 80, 820 390, 970 390" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M670 205 C 820 205, 820 190, 970 190" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M670 205 C 820 205, 820 190, 970 190" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M670 320 C 820 320, 820 190, 970 190" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M670 320 C 820 320, 820 190, 970 190" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M670 448 C 820 448, 820 190, 970 190" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M670 448 C 820 448, 820 190, 970 190" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <path d="M670 205 C 820 205, 820 390, 970 390" stroke="#A855F7" stroke-opacity=".28" stroke-width="5" fill="none"/>
+  <path class="flow" d="M670 205 C 820 205, 820 390, 970 390" stroke="#22D3EE" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 11" fill="none"/>
+  <g class="rise" style="animation-delay:0ms">
+    <circle cx="150" cy="250" r="59" stroke="#F5C542" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="150" cy="250" r="46" fill="#120A2A" fill-opacity=".85" stroke="#F5C542" stroke-width="2.6" filter="url(#glow)"/>
+    <circle class="pulse" cx="150" cy="250" r="7" fill="#F5C542"/>
+    <text x="150" y="326" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2" text-anchor="middle">JAVA 21</text>
+    <text x="150" y="346" fill="#F5C542" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">ROOT</text>
+  </g>
+  <g class="rise" style="animation-delay:110ms">
+    <circle cx="410" cy="140" r="51" stroke="#A855F7" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="410" cy="140" r="38" fill="#120A2A" fill-opacity=".85" stroke="#A855F7" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="410" cy="140" r="5.5" fill="#A855F7"/>
+    <text x="410" y="208" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">PAPER API</text>
+    <text x="410" y="228" fill="#A855F7" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER II</text>
+  </g>
+  <g class="rise" style="animation-delay:220ms">
+    <circle cx="410" cy="360" r="51" stroke="#22D3EE" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="410" cy="360" r="38" fill="#120A2A" fill-opacity=".85" stroke="#22D3EE" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="410" cy="360" r="5.5" fill="#22D3EE"/>
+    <text x="410" y="428" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">PYTHON</text>
+    <text x="410" y="448" fill="#22D3EE" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER II</text>
+  </g>
+  <g class="rise" style="animation-delay:330ms">
+    <circle cx="670" cy="80" r="47" stroke="#A855F7" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="670" cy="80" r="34" fill="#120A2A" fill-opacity=".85" stroke="#A855F7" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="670" cy="80" r="5.5" fill="#A855F7"/>
+    <text x="670" y="144" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">CUSTOM GUIS</text>
+    <text x="670" y="164" fill="#A855F7" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER III</text>
+  </g>
+  <g class="rise" style="animation-delay:440ms">
+    <circle cx="670" cy="205" r="47" stroke="#F5C542" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="670" cy="205" r="34" fill="#120A2A" fill-opacity=".85" stroke="#F5C542" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="670" cy="205" r="5.5" fill="#F5C542"/>
+    <text x="670" y="269" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">ECONOMIES</text>
+    <text x="670" y="289" fill="#F5C542" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER III</text>
+  </g>
+  <g class="rise" style="animation-delay:550ms">
+    <circle cx="670" cy="320" r="47" stroke="#A855F7" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="670" cy="320" r="34" fill="#120A2A" fill-opacity=".85" stroke="#A855F7" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="670" cy="320" r="5.5" fill="#A855F7"/>
+    <text x="670" y="384" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">ANTI-CHEAT</text>
+    <text x="670" y="404" fill="#A855F7" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER III</text>
+  </g>
+  <g class="rise" style="animation-delay:660ms">
+    <circle cx="670" cy="448" r="47" stroke="#22D3EE" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="670" cy="448" r="34" fill="#120A2A" fill-opacity=".85" stroke="#22D3EE" stroke-width="2" filter="url(#glow)"/>
+    <circle class="pulse" cx="670" cy="448" r="5.5" fill="#22D3EE"/>
+    <text x="670" y="512" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2" text-anchor="middle">AI AGENTS</text>
+    <text x="670" y="532" fill="#22D3EE" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">TIER III</text>
+  </g>
+  <g class="rise" style="animation-delay:770ms">
+    <circle cx="970" cy="190" r="65" stroke="#F5C542" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="970" cy="190" r="52" fill="#120A2A" fill-opacity=".85" stroke="#F5C542" stroke-width="2.6" filter="url(#glow)"/>
+    <circle class="pulse" cx="970" cy="190" r="7" fill="#F5C542"/>
+    <text x="970" y="272" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2" text-anchor="middle">NOCTRYX</text>
+    <text x="970" y="292" fill="#F5C542" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">MAIN QUEST</text>
+  </g>
+  <g class="rise" style="animation-delay:880ms">
+    <circle cx="970" cy="390" r="57" stroke="#22D3EE" stroke-opacity=".35" stroke-dasharray="3 9" class="spin"/>
+    <circle cx="970" cy="390" r="44" fill="#120A2A" fill-opacity=".85" stroke="#22D3EE" stroke-width="2.6" filter="url(#glow)"/>
+    <circle class="pulse" cx="970" cy="390" r="7" fill="#22D3EE"/>
+    <text x="970" y="464" fill="#F3EFFF" font-family="Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2" text-anchor="middle">ARSENAL</text>
+    <text x="970" y="484" fill="#22D3EE" font-family="'Courier New', monospace" font-size="11" letter-spacing="2.5" text-anchor="middle">SHIPPING</text>
+  </g>
+  <path d="M18 6 H1182 L1194 18 V542 L1182 554 H18 L6 542 V18 Z" stroke="#22D3EE" stroke-opacity=".65" stroke-width="2" fill="none"/>
+  <rect x="2" y="2" width="10" height="10" fill="#22D3EE"/>
+  <rect x="1188" y="2" width="10" height="10" fill="#22D3EE"/>
+  <rect x="2" y="548" width="10" height="10" fill="#22D3EE"/>
+  <rect x="1188" y="548" width="10" height="10" fill="#22D3EE"/>
+</svg>

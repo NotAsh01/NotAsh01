@@ -4,4 +4,9 @@
   <circle class="pulse" cx="28" cy="26" r="5" fill="#F5C542"/>
   <text x="44" y="32" fill="#F3EFFF" font-family="'Courier New', monospace" font-size="16" font-weight="bold" letter-spacing="3">SPIGOT</text>
   <path d="M136 33 L150 19 M142 19 H150 V27" stroke="#F5C542" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- v3fx -->
+  <defs><clipPath id="pill"><rect x="1" y="1" width="172" height="50" rx="25"/></clipPath>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".22"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+  <style>.kshine { animation: kshine 3.8s ease-in-out infinite; } @keyframes kshine { 0%,45% { transform: translateX(-174px) skewX(-16deg); } 80%,100% { transform: translateX(264px) skewX(-16deg); } }</style></defs>
+  <g clip-path="url(#pill)"><rect class="kshine" x="0" y="0" width="70" height="52" fill="url(#shine)"/></g>
 </svg>

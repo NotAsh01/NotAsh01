@@ -1,0 +1,21 @@
+<svg width="1200" height="36" viewBox="0 0 1200 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity="0"/><stop offset=".3" stop-color="#A855F7"/>
+      <stop offset=".5" stop-color="#F5C542"/><stop offset=".7" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb"><stop stop-color="#FFFFFF"/><stop offset=".4" stop-color="#F5C542"/><stop offset="1" stop-color="#F5C542" stop-opacity="0"/></radialGradient>
+    <style>
+      .flow { animation: flow 1s linear infinite; } @keyframes flow { to { stroke-dashoffset: -36; } }
+      .travel { animation: travel 4.2s ease-in-out infinite; }
+      @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(1080px); opacity: 0; } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; } @keyframes pulse { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <path d="M0 18 H1200" stroke="url(#beam)" stroke-width="2"/>
+  <path class="flow" d="M0 18 H1200" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1" stroke-dasharray="10 26"/>
+  <g class="travel"><circle cx="60" cy="18" r="15" fill="url(#orb)"/><circle cx="60" cy="18" r="3.6" fill="#FFFFFF"/></g>
+  <path d="M600 5 L613 18 L600 31 L587 18 Z" stroke="#F5C542" stroke-width="1.8" fill="#0B0618"/>
+  <circle class="pulse" cx="600" cy="18" r="3.4" fill="#F5C542"/>
+</svg>

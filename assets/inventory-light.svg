@@ -184,4 +184,14 @@
   <rect x="1188" y="2" width="10" height="10" fill="#7C3AED"/>
   <rect x="2" y="380" width="10" height="10" fill="#7C3AED"/>
   <rect x="1188" y="380" width="10" height="10" fill="#7C3AED"/>
+  <!-- v3fx -->
+  <defs><style>
+    .scanline { animation: scanline 5.5s ease-in-out infinite; }
+    @keyframes scanline { 0%,100% { transform: translateY(0); opacity: 0; } 14% { opacity: .8; } 50% { transform: translateY(252px); opacity: .8; } 64% { opacity: 0; } }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 2.8s ease-in-out infinite; }
+    @keyframes spark { 0%,100% { transform: scale(.5) rotate(0deg); opacity: .35; } 50% { transform: scale(1.25) rotate(45deg); opacity: 1; } }
+  </style></defs>
+  <g clip-path="url(#panelClip)"><rect class="scanline" x="40" y="112" width="1120" height="2.5" fill="#0891B2" opacity="0"/></g>
+  <path class="spark" d="M1096 96 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4 Z" fill="#B45309"/>
+  <path class="spark" style="animation-delay:1.4s" d="M96 356 l3.4 9.4 l9.4 3.4 l-9.4 3.4 l-3.4 9.4 l-3.4 -9.4 l-9.4 -3.4 l9.4 -3.4 Z" fill="#0891B2"/>
 </svg>

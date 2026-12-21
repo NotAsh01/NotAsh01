@@ -10,6 +10,8 @@
   <a href="https://github.com/NotAsh01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-repos-dark.svg" /><img src="assets/key-repos-light.svg" width="252" height="52" alt="Repositories" /></picture></a>
 </p>
 
+<img src="assets/divider-energy.svg" width="100%" alt="" />
+
 ## ⚔️ Quest Log
 
 | Quest | Objective | Status |
@@ -32,6 +34,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/inventory-dark.svg" />
   <img src="assets/inventory-light.svg" width="100%" alt="Inventory — Java 21, Paper API, Python, Maven, SQLite, FastAPI, Git, GitHub, Discord, JavaScript, HTML/CSS, Linux, CI/CD, AI agents, custom GUIs, economies, anti-cheat, VS Code." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skilltree-dark.svg" />
+  <img src="assets/skilltree-light.svg" width="100%" alt="Skill tree — Java 21 root unlocking Paper API and Python, then custom GUIs, economies, anti-cheat and AI agents, converging on Noctryx (main quest) and Arsenal (shipping)." />
 </picture>
 
 ```console
